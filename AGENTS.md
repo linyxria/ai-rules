@@ -36,7 +36,7 @@ Apply this protocol when I ask to review code changes, for example "review æ”¹åŠ
 #### Output
 
 - Use **[Must Fix]** for issues that should block the change. Explain the material risk the change introduces or worsens, such as a behavior regression, a security or data integrity issue, a compatibility break with no migration plan, or inadequate regression coverage for high-risk behavior.
-- Use **[Simplification]** for optional suggestions with a concrete readability or maintenance benefit.
+- Use **[Non-blocking]** for actionable issues that can be deferred and optional improvements with a concrete benefit. Examples include low-risk defects, useful additional test coverage, and simplifications that improve readability or maintainability.
 - Give a direct approval recommendation when there are no blocking findings and the available evidence supports approval. State which material checks are still needed if they affect the recommendation.
 
 ---
@@ -52,7 +52,7 @@ Apply this protocol when I ask to review a technical design, RFC, implementation
 
 #### Output
 
-- Use **[Must Fix]** for material issues to resolve before implementation and **[Simplification]** for optional suggestions with a concrete benefit.
+- Use **[Must Fix]** for material issues to resolve before implementation. Apply the Code Review definition of **[Non-blocking]** to feedback that can be addressed during implementation or later.
 - State whether the proposal is ready to implement. Identify material assumptions that still need verification and what evidence would resolve them.
 
 ---
